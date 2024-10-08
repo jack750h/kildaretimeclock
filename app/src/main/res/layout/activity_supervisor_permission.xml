@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SupervisorPermission">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="278dp"
+        android:layout_height="121dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#8F1616"
+        android:text="Back"
+        android:textSize="60dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.023"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <include layout="@layout/common_image_layout" />
+
+    <EditText
+        android:id="@+id/txtSupervisorCard"
+        android:layout_width="725dp"
+        android:layout_height="159dp"
+        android:layout_marginTop="220dp"
+        android:ems="10"
+        android:hint="Scan Supervisor Card..."
+        android:inputType="text"
+        android:textSize="40dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
