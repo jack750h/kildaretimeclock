@@ -116,7 +116,7 @@ class SyncService : Service() {
             MainScope().launch {
                 try {
                     val retrofit = Retrofit.Builder()
-                        .baseUrl("http://10.1.5.11/kildarekpi/api/")
+                        .baseUrl("http://192.168.2.70/KildareAPI/api/")
                         .addConverterFactory(GsonConverterFactory.create())
                         .build()
 
